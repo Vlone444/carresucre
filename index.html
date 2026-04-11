@@ -1,0 +1,1799 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carré Sucré — Pâtisserie Artisanale Halal à Guénange (57)</title>
+  <meta name="description" content="Pâtisserie artisanale halal à Guénange (57). Gâteaux sur mesure, cupcakes, macarons, pièces montées pour mariages, anniversaires et événements. Commandez via Instagram.">
+  <meta property="og:title" content="Carré Sucré — Pâtisserie Artisanale Halal">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Pâtisserie artisanale halal à Guénange (57). Gâteaux sur mesure, cupcakes, macarons, pièces montées pour mariages, anniversaires et événements.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    /* ===== CSS VARIABLES ===== */
+    :root {
+      --background: #f5f0e8;
+      --foreground: #3d3426;
+      --card: #faf6f0;
+      --card-foreground: #3d3426;
+      --primary: #8a6530;
+      --primary-foreground: #faf5ed;
+      --secondary: #ede5d8;
+      --secondary-foreground: #5c4d3a;
+      --muted: #ebe3d5;
+      --muted-foreground: #7a6b56;
+      --accent: #c9a070;
+      --border: #d8cdb8;
+      --cream: #f0e8d8;
+      --gold: #b8922e;
+      --gold-light: #d4bf7a;
+      --rose: #d9a0a0;
+      --brown: #4a3a25;
+      --brown-dark: #2a2018;
+      --ring: #9a7530;
+      --radius: 0.5rem;
+    }
+
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      background: var(--background);
+      color: var(--foreground);
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      max-width: 100vw;
+    }
+    h1,h2,h3,h4,h5,h6 { font-family: 'Playfair Display', Georgia, serif; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    button { border: none; cursor: pointer; font-family: inherit; }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes scroll-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes bounce-dot {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(12px); }
+    }
+    @keyframes pulse-icon {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+    }
+    @keyframes slideDown {
+      from { transform: translateY(-100%); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(5deg); }
+      75% { transform: rotate(-5deg); }
+    }
+    @keyframes wiggle-reverse {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-5deg); }
+      75% { transform: rotate(5deg); }
+    }
+
+    /* ===== SCROLL ANIMATIONS ===== */
+    .anim { opacity: 0; transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+    .anim.fade-up { transform: translateY(60px); }
+    .anim.fade-up-sm { transform: translateY(20px); }
+    .anim.fade-left { transform: translateX(-100px); }
+    .anim.fade-right { transform: translateX(100px); }
+    .anim.fade-left-sm { transform: translateX(-60px); }
+    .anim.fade-right-sm { transform: translateX(60px); }
+    .anim.scale-in { transform: scale(0.8); }
+    .anim.fade-up-rotate { transform: translateY(50px) perspective(1000px) rotateX(10deg); }
+    .anim.fade-up-scale { transform: translateY(50px) scale(0.9); }
+    .anim.visible {
+      opacity: 1;
+      transform: translateY(0) translateX(0) scale(1) rotateX(0deg);
+    }
+
+    /* ===== HIGHLIGHT MARK ===== */
+    .highlight-mark {
+      background: none;
+      color: inherit;
+      background-image:
+        linear-gradient(104deg, transparent 0.9%, oklch(0.78 0.12 25 / 0.5) 2.4%, oklch(0.78 0.12 25 / 0.35) 5.8%, oklch(0.78 0.12 25 / 0.15) 93%, oklch(0.78 0.12 25 / 0.42) 96%, transparent 98%),
+        linear-gradient(183deg, transparent 0%, oklch(0.78 0.12 25 / 0.15) 7.9%, transparent 15%);
+      background-size: 0% 85%;
+      background-repeat: no-repeat;
+      background-position: 0 55%;
+      padding: 0.05em 0.2em;
+      margin: 0 -0.1em;
+      border-radius: 0.3em 0.15em 0.25em 0.2em;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+      transition: background-size 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .highlight-mark.is-visible { background-size: 100% 85%; }
+    .highlight-mark:nth-of-type(2) { transition-delay: 0.15s; }
+    .highlight-mark:nth-of-type(3) { transition-delay: 0.3s; }
+    .highlight-mark:nth-of-type(4) { transition-delay: 0.45s; }
+    .highlight-mark:nth-of-type(5) { transition-delay: 0.6s; }
+    .highlight-mark:nth-of-type(6) { transition-delay: 0.75s; }
+    .highlight-mark:nth-of-type(7) { transition-delay: 0.9s; }
+
+    /* ===== HEADER ===== */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      padding: 16px 0;
+      background: linear-gradient(to bottom, rgba(42,32,24,0.4), transparent);
+      transition: all 0.4s ease;
+      animation: slideDown 0.8s ease forwards;
+    }
+    .header.scrolled {
+      background: rgba(245,240,232,0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+      padding: 8px 0;
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      transition: all 0.3s;
+    }
+    .header.scrolled .logo-img { width: 40px; height: 40px; }
+    .logo-text-group { display: flex; flex-direction: column; }
+    .logo-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--cream);
+      transition: color 0.3s;
+    }
+    .header.scrolled .logo-name { color: var(--foreground); }
+    .logo-sub {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: rgba(240,232,216,0.7);
+      transition: color 0.3s;
+    }
+    .header.scrolled .logo-sub { color: var(--muted-foreground); }
+
+    /* Desktop Nav */
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 4px;
+    }
+    @media (min-width: 1024px) { .nav-desktop { display: flex; } }
+    .nav-link {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 8px 16px;
+      border-radius: 999px;
+      color: rgba(240,232,216,0.6);
+      transition: all 0.3s;
+      font-weight: 500;
+    }
+    .header.scrolled .nav-link { color: rgba(61,52,38,0.6); }
+    .nav-link:hover, .nav-link.active {
+      color: var(--cream);
+      background: rgba(240,232,216,0.15);
+    }
+    .header.scrolled .nav-link:hover, .header.scrolled .nav-link.active {
+      color: var(--foreground);
+      background: rgba(237,229,216,0.5);
+    }
+    .nav-instagram {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: rgba(240,232,216,0.95);
+      color: var(--brown-dark);
+      transition: all 0.3s;
+    }
+    .header.scrolled .nav-instagram {
+      background: var(--brown-dark);
+      color: var(--cream);
+    }
+    .nav-instagram:hover { transform: scale(1.05); }
+    .nav-instagram svg { width: 16px; height: 16px; }
+
+    /* Mobile menu button */
+    .menu-btn {
+      display: flex;
+      background: none;
+      color: var(--cream);
+      padding: 8px;
+      transition: color 0.3s;
+    }
+    .header.scrolled .menu-btn { color: var(--foreground); }
+    @media (min-width: 1024px) { .menu-btn { display: none; } }
+    .menu-btn svg { width: 28px; height: 28px; }
+
+    /* Mobile menu */
+    .mobile-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: rgba(245,240,232,0.98);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: all 0.4s ease;
+    }
+    .mobile-menu.open {
+      max-height: 500px;
+      opacity: 1;
+      padding: 16px 24px 24px;
+    }
+    .mobile-menu a {
+      display: block;
+      padding: 12px 0;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--foreground);
+      opacity: 0;
+      transform: translateY(-10px);
+      transition: all 0.3s ease;
+    }
+    .mobile-menu.open a {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .mobile-menu .mobile-insta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: var(--brown-dark);
+      color: var(--cream);
+      font-size: 13px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1);
+      transition: transform 0.1s linear;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(42,32,24,0.6);
+      z-index: 2;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 0 24px;
+      max-width: 900px;
+    }
+    .hero-subtitle {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: rgba(240,232,216,0.8);
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 24px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroFadeIn 1s ease forwards;
+    }
+    @keyframes heroFadeIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      color: var(--cream);
+      font-size: 2.5rem;
+      line-height: 1.15;
+      margin-bottom: 24px;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: heroFadeIn 1.2s ease 0.2s forwards;
+    }
+    @media (min-width: 768px) { .hero h1 { font-size: 4rem; } }
+    @media (min-width: 1024px) { .hero h1 { font-size: 5.5rem; } }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+    .hero-desc {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: rgba(240,232,216,0.9);
+      margin-bottom: 40px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroFadeIn 1s ease 0.5s forwards;
+    }
+    @media (min-width: 768px) { .hero-desc { font-size: 1.5rem; } }
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      border-radius: 999px;
+      background: rgba(240,232,216,0.95);
+      color: var(--brown-dark);
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+      opacity: 0;
+      animation: heroFadeIn 1s ease 0.8s forwards;
+    }
+    .hero-cta:hover { transform: scale(1.05); }
+    .hero-cta svg { width: 20px; height: 20px; }
+
+    /* Scroll indicator */
+    .scroll-indicator {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      width: 24px;
+      height: 40px;
+      border: 2px solid rgba(240,232,216,0.4);
+      border-radius: 999px;
+      display: flex;
+      justify-content: center;
+      padding-top: 8px;
+    }
+    .scroll-dot {
+      width: 4px;
+      height: 4px;
+      background: rgba(240,232,216,0.6);
+      border-radius: 50%;
+      animation: bounce-dot 1.5s ease-in-out infinite;
+    }
+
+    /* ===== MARQUEE BANNER ===== */
+    .marquee-banner {
+      background: var(--brown-dark);
+      padding: 16px 0;
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      white-space: nowrap;
+      animation: scroll-left 20s linear infinite;
+    }
+    .marquee-item {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: rgba(240,232,216,0.9);
+      font-size: 18px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .marquee-sep {
+      color: var(--gold);
+      margin: 0 24px;
+      flex-shrink: 0;
+    }
+
+    /* ===== SECTION UTILITIES ===== */
+    .section-label {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--gold);
+      font-size: 14px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 2.25rem;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    @media (min-width: 768px) { .section-title { font-size: 3rem; } }
+    .section-title em {
+      font-style: italic;
+      color: var(--primary);
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    /* ===== ABOUT / HISTOIRE ===== */
+    .about {
+      background: var(--cream);
+      padding: 96px 0;
+    }
+    .about-grid {
+      display: block;
+      gap: 64px;
+      align-items: center;
+    }
+    @media (min-width: 768px) { .about-grid { display: grid; grid-template-columns: 1fr 1fr; } }
+    .about-images {
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.5s;
+    }
+    .about-images:hover { transform: scale(1.02); }
+    .about-img-main {
+      width: 75%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 1rem;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    }
+    .about-img-secondary {
+      position: absolute;
+      bottom: -32px;
+      right: -16px;
+      width: 66%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 1rem;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+      border: 4px solid var(--cream);
+    }
+    .about-text p {
+      color: var(--muted-foreground);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .about-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+    .stat-number {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.875rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    .stat-label {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      color: var(--muted-foreground);
+    }
+
+    /* ===== GALLERY / CREATIONS ===== */
+    .creations {
+      background: var(--background);
+      padding: 96px 0;
+    }
+    .creations-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    @media (min-width: 768px) { .gallery-grid { grid-template-columns: repeat(3, 1fr); } }
+    .gallery-card {
+      position: relative;
+      border-radius: 1rem;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.4s;
+    }
+    .gallery-card:hover { transform: translateY(-8px); }
+    @media (min-width: 768px) {
+      .gallery-card.row-span-2 { grid-row: span 2; }
+      .gallery-card.col-span-2 { grid-column: span 2; }
+    }
+    .gallery-box-img { height: 540px; object-fit: cover; width: 100%; }
+    @media (max-width: 480px) {
+      .gallery-box-img { height: 220px !important; }
+    }
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s;
+      min-height: 200px;
+    }
+    .gallery-card:hover img { transform: scale(1.1); }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(42,32,24,0.8), rgba(42,32,24,0.3), transparent);
+      opacity: 0;
+      transition: opacity 0.5s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .gallery-card:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay svg { width: 28px; height: 28px; color: white; fill: white; }
+    .gallery-overlay .likes {
+      color: white;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .gallery-overlay .gallery-name {
+      color: var(--cream);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border-radius: 999px;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+    .btn-dark {
+      background: var(--brown-dark);
+      color: var(--cream);
+    }
+    .btn-dark:hover { transform: scale(1.05); }
+    .creations-footer { text-align: center; }
+
+    /* ===== SAVEURS ===== */
+    .saveurs {
+      background: var(--cream);
+      padding: 96px 0;
+    }
+    .saveurs-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .saveurs-grid {
+      display: grid;
+      gap: 40px;
+    }
+    @media (min-width: 768px) { .saveurs-grid { grid-template-columns: 1fr 1fr; } }
+    .saveur-card {
+      background: var(--card);
+      padding: 32px;
+      border-radius: 1rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      border: 1px solid var(--border);
+      transition: transform 0.3s;
+    }
+    .saveur-card:hover { transform: scale(1.02); }
+    .saveur-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .saveur-icon.gold-bg { background: rgba(184,146,46,0.2); }
+    .saveur-icon.rose-bg { background: rgba(217,160,160,0.2); }
+    .saveur-icon svg { width: 24px; height: 24px; }
+    .saveur-icon.gold-bg svg { color: var(--gold); }
+    .saveur-icon.rose-bg svg { color: var(--rose); }
+    .saveur-card h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .tag {
+      background: var(--secondary);
+      color: var(--secondary-foreground);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+    .tag.gold-hover:hover {
+      background: rgba(184,146,46,0.1);
+      border-color: rgba(184,146,46,0.3);
+    }
+    .tag.rose-hover:hover {
+      background: rgba(217,160,160,0.1);
+      border-color: rgba(217,160,160,0.3);
+    }
+
+    /* ===== TESTIMONIALS / AVIS ===== */
+    .avis {
+      background: var(--background);
+      padding: 96px 0;
+      overflow: hidden;
+    }
+    .avis-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .avis-wrapper {
+      position: relative;
+    }
+    .avis-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      transition: all 0.3s;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .avis-nav-btn:hover {
+      background: var(--brown-dark);
+      color: var(--cream);
+      border-color: var(--brown-dark);
+    }
+    .avis-nav-btn svg { width: 20px; height: 20px; }
+    .avis-nav-prev { left: 8px; }
+    .avis-nav-next { right: 8px; }
+    @media (max-width: 768px) {
+      .avis-nav-prev { left: 4px; }
+      .avis-nav-next { right: 4px; }
+    }
+    @media (max-width: 768px) {
+      .avis-nav-btn { display: flex; }
+    }
+    .avis-grid {
+      display: flex;
+      gap: 24px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 8px 48px 24px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .avis-grid::-webkit-scrollbar { display: none; }
+    .avis-card {
+      background: var(--card);
+      padding: 28px;
+      border-radius: 1rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+      flex-shrink: 0;
+      width: 340px;
+      scroll-snap-align: start;
+    }
+    @media (min-width: 768px) { .avis-card { width: 380px; } }
+    @media (min-width: 1024px) { .avis-card { width: 400px; } }
+    .avis-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+    }
+    .avis-quote-icon {
+      color: rgba(184,146,46,0.3);
+      margin-bottom: 12px;
+    }
+    .avis-quote-icon svg { width: 32px; height: 32px; }
+    .avis-text {
+      font-style: italic;
+      color: rgba(61,52,38,0.8);
+      line-height: 1.7;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .avis-stars {
+      display: flex;
+      gap: 2px;
+      margin-bottom: 16px;
+    }
+    .avis-stars svg { width: 18px; height: 18px; color: var(--gold); fill: var(--gold); }
+    .avis-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .avis-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .avis-badge {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12px;
+      background: var(--secondary);
+      padding: 4px 12px;
+      border-radius: 999px;
+      color: var(--secondary-foreground);
+    }
+
+    /* ===== COMMANDER ===== */
+    .commander {
+      background: var(--brown-dark);
+      padding: 96px 0;
+    }
+    .commander-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+    .commander-header .section-label { color: var(--gold); }
+    .commander-header .section-title { color: var(--cream); }
+    .commander-header .section-title em { color: var(--gold-light); }
+    .steps-grid {
+      display: grid;
+      gap: 32px;
+      margin-bottom: 48px;
+    }
+    @media (min-width: 768px) { .steps-grid { grid-template-columns: repeat(3, 1fr); } }
+    .step {
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .step:hover { transform: translateY(-10px); }
+    .step-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: rgba(184,146,46,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      animation: pulse-icon 3s ease-in-out infinite;
+      transition: transform 0.3s;
+    }
+    .step:hover .step-icon { transform: rotate(10deg) scale(1.1); }
+    .step-icon svg { width: 32px; height: 32px; color: var(--gold); }
+    .step h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--cream);
+      margin-bottom: 12px;
+    }
+    .step p {
+      color: rgba(240,232,216,0.7);
+      line-height: 1.7;
+      font-size: 14px;
+    }
+    .commander-cta {
+      text-align: center;
+    }
+    .commander-cta .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      border-radius: 999px;
+      background: var(--cream);
+      color: var(--brown-dark);
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      transition: all 0.3s;
+    }
+    .commander-cta .btn-cta:hover {
+      transform: scale(1.08);
+      background: var(--gold-light);
+    }
+    .commander-cta .btn-cta svg { width: 20px; height: 20px; }
+
+    /* ===== INSTAGRAM SECTION ===== */
+    .instagram-section {
+      background: var(--cream);
+      padding: 96px 0;
+    }
+    .instagram-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .instagram-header .section-label {
+      color: var(--gold);
+      letter-spacing: 0.3em;
+    }
+    .btn-instagram-gradient {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      color: white;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+      box-shadow: 0 4px 20px rgba(220,39,67,0.3);
+      transition: all 0.3s;
+      margin-top: 20px;
+    }
+    .btn-instagram-gradient:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 30px rgba(220,39,67,0.4);
+    }
+    .btn-instagram-gradient svg { width: 18px; height: 18px; }
+    .slideshow-container {
+      max-width: 512px;
+      margin: 0 auto;
+    }
+    .slideshow {
+      position: relative;
+      aspect-ratio: 4/5;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+      background: var(--brown-dark);
+    }
+    .slideshow video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.6s;
+    }
+    .slideshow video.active { opacity: 1; }
+    .slide-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+      transition: all 0.3s;
+      z-index: 5;
+    }
+    .slide-arrow:hover { background: white; transform: translateY(-50%) scale(1.1); }
+    .slide-arrow.left { left: 12px; }
+    .slide-arrow.right { right: 12px; }
+    .slide-arrow svg { width: 20px; height: 20px; color: var(--brown-dark); }
+    .slide-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .slide-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--border);
+      transition: all 0.3s;
+      cursor: pointer;
+    }
+    .slide-dot:hover { background: var(--muted-foreground); }
+    .slide-dot.active {
+      background: var(--primary);
+      transform: scale(1.25);
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--brown-dark);
+      border-top: 1px solid rgba(240,232,216,0.1);
+    }
+    .footer-content {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      display: grid;
+      gap: 48px;
+    }
+    @media (min-width: 768px) { .footer-content { grid-template-columns: repeat(3, 1fr); } }
+    .footer-brand-name {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .footer-brand-name img { width: 40px; height: 40px; border-radius: 50%; }
+    .footer-brand-name span {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--cream);
+    }
+    .footer p.brand-desc {
+      font-size: 14px;
+      color: rgba(240,232,216,0.6);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+    .footer-insta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold);
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+    .footer-insta-link:hover { color: var(--gold-light); }
+    .footer-insta-link svg { width: 18px; height: 18px; }
+    .footer-col h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--cream);
+      margin-bottom: 20px;
+    }
+    .footer-col a {
+      display: block;
+      font-size: 14px;
+      color: rgba(240,232,216,0.6);
+      padding: 4px 0;
+      transition: color 0.3s;
+    }
+    .footer-col a:hover { color: var(--gold); }
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      color: rgba(240,232,216,0.6);
+    }
+    .footer-contact-item svg { width: 18px; height: 18px; color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+    .footer-contact-item a { display: inline; padding: 0; }
+    .footer-bottom {
+      border-top: 1px solid rgba(240,232,216,0.1);
+      margin-top: 48px;
+      padding-top: 32px;
+      text-align: center;
+    }
+    .footer-bottom p {
+      font-size: 12px;
+      color: rgba(240,232,216,0.4);
+    }
+
+    /* ===== MOBILE RESPONSIVE (smartphones) ===== */
+    @media (max-width: 480px) {
+      /* Header */
+      .header { padding: 12px 0; }
+      .header.scrolled { padding: 8px 0; }
+      .logo-img { width: 40px; height: 40px; }
+      .header.scrolled .logo-img { width: 36px; height: 36px; }
+      .logo-name { font-size: 1rem; }
+      .logo-sub { font-size: 8px; }
+      .header-inner { padding: 0 16px; }
+      .menu-btn svg { width: 24px; height: 24px; }
+
+      /* Hero */
+      .hero h1 { font-size: 1.75rem; line-height: 1.2; }
+      .hero-subtitle { font-size: 10px; letter-spacing: 0.2em; margin-bottom: 16px; }
+      .hero-desc { font-size: 1rem; margin-bottom: 24px; }
+      .hero-cta { padding: 12px 20px; font-size: 14px; }
+      .hero-cta svg { width: 18px; height: 18px; }
+      .scroll-indicator { bottom: 20px; }
+
+      /* Marquee */
+      .marquee-item { font-size: 12px; }
+      .marquee-sep { margin: 0 16px; }
+
+      /* Sections */
+      .section-label { font-size: 11px; letter-spacing: 0.2em; }
+      .section-title { font-size: 1.5rem; }
+      .container { padding: 0 16px; }
+
+      /* About */
+      .about { padding: 64px 0; }
+      .about-grid { gap: 32px; }
+      .about-images { order: 1; margin: 0 -24px; }
+      .about-img-main { width: 100%; height: 280px; border-radius: 0; }
+      .about-img-secondary { display: none; }
+      .about-text { order: 2; }
+      .about-text p { font-size: 14px; line-height: 1.7; }
+      .about-stats { gap: 16px; margin-top: 24px; }
+      .stat-number { font-size: 1.25rem; }
+      .stat-label { font-size: 11px; }
+
+      /* Creations */
+      .creations { padding: 64px 0; }
+      .creations-header { margin-bottom: 32px; }
+      .gallery-grid { grid-template-columns: 1fr; gap: 12px; margin-bottom: 32px; }
+      .gallery-card.row-span-2 { grid-row: span 1; }
+      .gallery-card.col-span-2 { grid-column: span 1; }
+      .gallery-card img { min-height: 180px; }
+      .gallery-overlay .gallery-name { font-size: 14px; }
+      .gallery-overlay svg { width: 20px; height: 20px; }
+      .gallery-overlay .likes { font-size: 12px; }
+
+      /* Saveurs */
+      .saveurs { padding: 64px 0; }
+      .saveurs-header { margin-bottom: 32px; }
+      .saveurs-grid { gap: 24px; }
+      .saveur-card { padding: 20px; }
+      .saveur-icon { width: 40px; height: 40px; margin-bottom: 12px; }
+      .saveur-icon svg { width: 20px; height: 20px; }
+      .saveur-card h3 { font-size: 1.25rem; margin-bottom: 12px; }
+      .tags { gap: 8px; }
+      .tag { padding: 6px 12px; font-size: 12px; }
+
+      /* Avis */
+      .avis { padding: 64px 0; }
+      .avis-header { margin-bottom: 32px; }
+      .avis-grid { padding: 8px 16px 16px; gap: 16px; }
+      .avis-card { width: 280px; padding: 20px; }
+      .avis-text { font-size: 13px; }
+      .avis-quote-icon svg { width: 24px; height: 24px; }
+      .avis-stars svg { width: 14px; height: 14px; }
+      .avis-nav-btn { width: 36px; height: 36px; }
+      .avis-nav-btn svg { width: 16px; height: 16px; }
+      .avis-nav-prev { left: 4px; }
+      .avis-nav-next { right: 4px; }
+
+      /* Commander */
+      .commander { padding: 64px 0; }
+      .commander-header { margin-bottom: 40px; }
+      .steps-grid { gap: 32px; margin-bottom: 32px; }
+      .step-icon { width: 60px; height: 60px; margin-bottom: 16px; }
+      .step-icon svg { width: 24px; height: 24px; }
+      .step h3 { font-size: 1.1rem; margin-bottom: 8px; }
+      .step p { font-size: 13px; line-height: 1.6; }
+      .commander-cta .btn-cta { padding: 14px 24px; font-size: 14px; }
+      .commander-cta .btn-cta svg { width: 18px; height: 18px; }
+
+      /* Instagram */
+      .instagram-section { padding: 64px 0; }
+      .instagram-header { margin-bottom: 32px; }
+      .slideshow-container { max-width: 100%; }
+      .slideshow { border-radius: 0.5rem; }
+      .slide-arrow { width: 32px; height: 32px; }
+      .slide-arrow.left { left: 8px; }
+      .slide-arrow.right { right: 8px; }
+      .slide-arrow svg { width: 16px; height: 16px; }
+      .slide-dot { width: 8px; height: 8px; }
+
+      /* Footer */
+      .footer { padding: 64px 0 32px; }
+      .footer-content { padding: 48px 16px; gap: 32px; }
+      .footer-brand-name img { width: 32px; height: 32px; }
+      .footer-brand-name span { font-size: 1rem; }
+      .brand-desc { font-size: 13px; }
+      .footer-col h4 { font-size: 16px; margin-bottom: 16px; }
+      .footer-col a { font-size: 13px; padding: 6px 0; }
+      .footer-contact-item { font-size: 13px; }
+      .footer-contact-item svg { width: 16px; height: 16px; }
+      .footer-bottom { margin-top: 32px; padding-top: 24px; }
+      .footer-bottom p { font-size: 11px; }
+
+      /* Animations - prevent on mobile for performance */
+      .anim { transition: all 0.3s ease; }
+    }
+
+    /* ===== TABLET RESPONSIVE ===== */
+    @media (min-width: 481px) and (max-width: 768px) {
+      .hero h1 { font-size: 2.25rem; }
+      .section-title { font-size: 1.75rem; }
+      .about { padding: 72px 0; }
+      .about-img-main { height: 350px; }
+      .about-img-secondary { height: 200px; bottom: -24px; right: -12px; width: 55%; }
+      .creations, .saveurs, .avis, .commander, .instagram-section { padding: 72px 0; }
+      .gallery-grid { gap: 12px; }
+      .saveurs-grid { gap: 24px; }
+      .saveur-card { padding: 24px; }
+      .avis-card { width: 300px; }
+      .step-icon { width: 64px; height: 64px; }
+      .footer-content { gap: 32px; }
+    }
+
+    /* ===== LARGE DESKTOP ===== */
+    @media (min-width: 1280px) {
+      .hero h1 { font-size: 6rem; }
+      .container { padding: 0 48px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#hero" class="logo-group">
+      <img src="assets/logo/logo-blanc.png" alt="Logo Carré Sucré" class="logo-img">
+      <div class="logo-text-group">
+        <span class="logo-name">Carré Sucré</span>
+        <span class="logo-sub">Pâtisserie Artisanale</span>
+      </div>
+    </a>
+    <nav class="nav-desktop">
+      <a href="#hero" class="nav-link active">Accueil</a>
+      <a href="#histoire" class="nav-link">Notre Histoire</a>
+      <a href="#creations" class="nav-link">Créations</a>
+      <a href="#saveurs" class="nav-link">Saveurs</a>
+      <a href="#avis" class="nav-link">Avis</a>
+      <a href="#commander" class="nav-link">Commander</a>
+      <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener" class="nav-instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Instagram
+      </a>
+    </nav>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">
+      <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero" onclick="closeMenu()">Accueil</a>
+    <a href="#histoire" onclick="closeMenu()">Notre Histoire</a>
+    <a href="#creations" onclick="closeMenu()">Créations</a>
+    <a href="#saveurs" onclick="closeMenu()">Saveurs</a>
+    <a href="#avis" onclick="closeMenu()">Avis</a>
+    <a href="#commander" onclick="closeMenu()">Commander</a>
+    <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener" class="mobile-insta">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      @carre_sucre__57
+    </a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="assets/hero/biscuits-hajj.jpg" alt="Pâtisserie artisanale" id="heroBg">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content" id="heroContent">
+    <p class="hero-subtitle">Pâtisserie Artisanale • Guénange 57</p>
+    <h1>L'art sucré, créé pour vos moments <em>inoubliables</em></h1>
+    <p class="hero-desc">Des créations sur mesure, faites avec passion et savoir-faire</p>
+    <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener" class="hero-cta">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      Commander via Instagram
+    </a>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE BANNER ===== -->
+<section class="marquee-banner">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</section>
+
+<!-- ===== NOTRE HISTOIRE ===== -->
+<section class="about" id="histoire">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images anim fade-left" id="aboutImages">
+        <img src="assets/about/about-chef.jpg" alt="Pâtissière Carré Sucré" class="about-img-main" loading="lazy">
+        <img src="assets/about/about-hands.jpg" alt="Décoration artisanale" class="about-img-secondary anim fade-left-sm" loading="lazy" style="transition-delay:0.4s">
+      </div>
+      <div class="about-text anim fade-right" id="aboutText" style="transition-delay:0.2s">
+        <p class="section-label">Notre Histoire</p>
+        <h2 class="section-title">Une passion née du <em>cœur</em></h2>
+        <p>Carré Sucré est né d'une passion profonde pour la <mark class="highlight-mark">pâtisserie artisanale</mark>. Chaque création est le fruit d'un savoir-faire transmis avec amour, alliant tradition et modernité.</p>
+        <p>Basée à <mark class="highlight-mark">Guénange (57)</mark>, notre pâtisserie se distingue par son engagement envers <mark class="highlight-mark">la qualité</mark> : des ingrédients soigneusement sélectionnés, des recettes élaborées avec précision et un souci du détail qui fait <mark class="highlight-mark">toute la différence.</mark></p>
+        <p>Chaque gâteau raconte une histoire, celle de vos moments les plus précieux. Mariages, anniversaires, baptêmes ou simple envie de douceur — nous mettons <mark class="highlight-mark">tout notre cœur dans chaque création.</mark></p>
+        <div class="about-stats">
+          <div class="stat anim scale-in" style="transition-delay:0.3s">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Créations réalisées</div>
+          </div>
+          <div class="stat anim scale-in" style="transition-delay:0.45s">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Fait maison</div>
+          </div>
+          <div class="stat anim scale-in" style="transition-delay:0.6s">
+            <div class="stat-number">Halal</div>
+            <div class="stat-label">Certifié</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NOS CRÉATIONS ===== -->
+<section class="creations" id="creations">
+  <div class="container">
+    <div class="creations-header anim fade-up-sm">
+      <p class="section-label">Nos Créations</p>
+      <h2 class="section-title">Chaque gâteau est une <em>œuvre d'art</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-card anim fade-up" style="transition-delay:0s">
+        <img src="assets/galerie/cupcakes-baby-shower.jpg" alt="Cupcakes baby shower" loading="lazy">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">142</span>
+          <span class="gallery-name">Cupcakes baby shower</span>
+        </div>
+      </div>
+      <div class="gallery-card row-span-2 anim fade-up" style="transition-delay:0.08s">
+        <img src="assets/galerie/gateau-bapteme-alessio.jpg" alt="pièces montées" loading="lazy">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">87</span>
+          <span class="gallery-name">pièces montées</span>
+        </div>
+      </div>
+      <div class="gallery-card anim fade-up" style="transition-delay:0.16s">
+        <img src="assets/galerie/gateau-mariage-detail.jpg" alt="Gâteau mariage" loading="lazy">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">156</span>
+          <span class="gallery-name">Gâteau mariage</span>
+        </div>
+      </div>
+      <div class="gallery-card anim fade-up" style="transition-delay:0.24s">
+        <img src="assets/galerie/cupcakes-roses.jpg" alt="Cupcakes roses" loading="lazy">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">98</span>
+          <span class="gallery-name">cupcakes roses</span>
+        </div>
+      </div>
+      <div class="gallery-card anim fade-up" style="transition-delay:0.32s">
+        <img src="assets/galerie/number-cake-11.jpg" alt="Number cakes" loading="lazy">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">113</span>
+          <span class="gallery-name">number cakes</span>
+        </div>
+      </div>
+      <div class="gallery-card col-span-2 anim fade-up" style="transition-delay:0.4s">
+        <img src="assets/galerie/box-salee-apero-1.jpg" alt="Plateaux salés" loading="lazy" class="gallery-box-img">  
+        <div class="gallery-overlay"> 
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">67</span>
+          <span class="gallery-name">Plateaux salés</span>
+        </div>
+      </div>
+      <div class="gallery-card anim fade-up" style="transition-delay:0.48s">
+        <img src="assets/galerie/box-cupcakes.jpg" alt="box-cupcakes" loading="lazy" class="gallery-box-img">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">54</span>
+          <span class="gallery-name">box cupcakes</span>
+        </div>
+      </div>
+      <div class="gallery-card anim fade-up" style="transition-delay:0.56s">
+        <img src="assets/galerie/buffet-sale-3.jpg" alt="Mini burgers & snacks" loading="lazy">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">129</span>
+          <span class="gallery-name">Mini burgers & snacks</span>
+        </div>
+      </div>
+      <div class="gallery-card anim fade-up" style="transition-delay:0.64s">
+        <img src="assets/galerie/gateau-noir-or.jpg" alt="Gâteau or" loading="lazy">
+        <div class="gallery-overlay">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="likes">76</span>
+          <span class="gallery-name">Gâteau or</span>
+        </div>
+      </div>
+    </div>
+    <div class="creations-footer">
+      <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener" class="btn-pill btn-dark">
+        Voir toutes nos créations
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NOS SAVEURS ===== -->
+<section class="saveurs" id="saveurs">
+  <div class="container">
+    <div class="saveurs-header anim fade-up-sm">
+      <p class="section-label">Nos Saveurs</p>
+      <h2 class="section-title">Des parfums qui <em>éveillent les sens</em></h2>
+    </div>
+    <div class="saveurs-grid">
+      <div class="saveur-card anim fade-left-sm">
+        <div class="saveur-icon gold-bg">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22h20"/><path d="M3.6 15.4A2 2 0 0 1 4 14V10a8 8 0 0 1 16 0v4a2 2 0 0 1 .4 1.4l.6 4.6H3l.6-4.6z"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        </div>
+        <h3>Gâteaux</h3>
+        <div class="tags">
+          <span class="tag gold-hover anim scale-in" style="transition-delay:0.05s">Kinder Bueno</span>
+          <span class="tag gold-hover anim scale-in" style="transition-delay:0.1s">Fruits Rouges</span>
+          <span class="tag gold-hover anim scale-in" style="transition-delay:0.15s">Spéculoos</span>
+          <span class="tag gold-hover anim scale-in" style="transition-delay:0.2s">Vanille</span>
+          <span class="tag gold-hover anim scale-in" style="transition-delay:0.25s">Chocolat</span>
+          <span class="tag gold-hover anim scale-in" style="transition-delay:0.3s">Chocolat Blanc</span>
+          <span class="tag gold-hover anim scale-in" style="transition-delay:0.35s">Praliné</span>
+        </div>
+      </div>
+      <div class="saveur-card anim fade-right-sm">
+        <div class="saveur-icon rose-bg">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        </div>
+        <h3>Cupcakes</h3>
+        <p style="font-size: 13px; color: var(--muted-foreground); margin-bottom: 12px;">En vente par box de 12 ou 24</p>
+        <div class="tags">
+          <span class="tag rose-hover anim scale-in" style="transition-delay:0.05s">Spéculoos Kinder Bueno</span>
+          <span class="tag rose-hover anim scale-in" style="transition-delay:0.1s">Caramel</span>
+          <span class="tag rose-hover anim scale-in" style="transition-delay:0.15s">Mangue</span>
+          <span class="tag rose-hover anim scale-in" style="transition-delay:0.2s">Fruits Rouges</span>
+          <span class="tag rose-hover anim scale-in" style="transition-delay:0.25s">Vanille</span>
+          <span class="tag rose-hover anim scale-in" style="transition-delay:0.3s">Chocolat</span>
+          <span class="tag rose-hover anim scale-in" style="transition-delay:0.35s">Pistache</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TÉMOIGNAGES ===== -->
+<section class="avis" id="avis">
+  <div class="container">
+    <div class="avis-header anim fade-up-sm">
+      <p class="section-label">Témoignages</p>
+      <h2 class="section-title">Ce que disent nos <em>clients</em></h2>
+    </div>
+    <div class="avis-wrapper">
+      <button class="avis-nav-btn avis-nav-prev" onclick="scrollAvis(-1)" aria-label="Précédent">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="avis-grid" id="avisGrid">
+      <div class="avis-card anim fade-up-rotate" style="transition-delay:0s">
+        <div class="avis-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="avis-text">Je tenais à vous remercier chaleureusement pour le magnifique et délicieux gâteau que vous avez réalisé. Il a été un véritable succès, autant visuellement qu'au niveau du goût. Tous les invités ont été conquis et je n'ai eu que des compliments à ce sujet. Encore bravo et merci.</p>
+        <div class="avis-stars"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="avis-footer"><span class="avis-name">Cliente Instagram</span><span class="avis-badge">Gâteau sur mesure</span></div>
+      </div>
+      <div class="avis-card anim fade-up-rotate" style="transition-delay:0.12s">
+        <div class="avis-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="avis-text">J'ai pas les mots tellement c'était bon, écoute il n'en reste plus ! Tout le monde te dit merci, je voulais en garder pour chez moi mais il n'y a plus rien.</p>
+        <div class="avis-stars"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="avis-footer"><span class="avis-name">Cliente Instagram</span><span class="avis-badge">Événement</span></div>
+      </div>
+      <div class="avis-card anim fade-up-rotate" style="transition-delay:0.24s">
+        <div class="avis-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="avis-text">Super bon, super professionnel, je recommande fortement et je commanderai très bientôt !</p>
+        <div class="avis-stars"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="avis-footer"><span class="avis-name">Client Instagram</span><span class="avis-badge">Commande</span></div>
+      </div>
+      <div class="avis-card anim fade-up-rotate" style="transition-delay:0.36s">
+        <div class="avis-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="avis-text">Magnifique gâteau pour le mariage, très satisfaite du résultat, encore plus beau que le modèle que je lui avais envoyé. Fait avec amour et soin de sa part.</p>
+        <div class="avis-stars"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="avis-footer"><span class="avis-name">Cliente Instagram</span><span class="avis-badge">Mariage</span></div>
+      </div>
+      <div class="avis-card anim fade-up-rotate" style="transition-delay:0.48s">
+        <div class="avis-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="avis-text">Très bon gâteau et mes convives ont également adoré. Gâteau fini sur place, même pas une miette de restée !</p>
+        <div class="avis-stars"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="avis-footer"><span class="avis-name">Client Instagram</span><span class="avis-badge">Événement</span></div>
+      </div>
+      <div class="avis-card anim fade-up-rotate" style="transition-delay:0.6s">
+        <div class="avis-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="avis-text">Merci infiniment pour le temps et l'investissement pour mon anniversaire. Je sais que 500 pièces c'est énorme mais la qualité de ton travail reste incroyable. Tout le monde a adoré, le design était super, il ne restait presque plus rien !</p>
+        <div class="avis-stars"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="avis-footer"><span class="avis-name">Cliente Instagram</span><span class="avis-badge">Anniversaire</span></div>
+      </div>
+      <button class="avis-nav-btn avis-nav-next" onclick="scrollAvis(1)" aria-label="Suivant">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMMANDER ===== -->
+<section class="commander" id="commander">
+  <div class="container">
+    <div class="commander-header anim fade-up-sm">
+      <p class="section-label">Comment commander</p>
+      <h2 class="section-title">Simple comme <em>1, 2, 3</em></h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step anim fade-up-scale" style="transition-delay:0s">
+        <div class="step-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>1. Contactez-nous</h3>
+        <p>Envoyez-nous un message sur Instagram avec vos envies, la date et le nombre de personnes.</p>
+      </div>
+      <div class="step anim fade-up-scale" style="transition-delay:0.2s">
+        <div class="step-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+        </div>
+        <h3>2. Création sur mesure</h3>
+        <p>Nous élaborons ensemble votre création : saveurs, design, couleurs et thème.</p>
+      </div>
+      <div class="step anim fade-up-scale" style="transition-delay:0.4s">
+        <div class="step-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h3>3. Livraison / Retrait</h3>
+        <p>Récupérez votre commande à Guénange ou optez pour la livraison le jour J.</p>
+      </div>
+    </div>
+    <div class="commander-cta anim fade-up-scale" style="transition-delay:0.8s">
+      <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener" class="btn-cta">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Commander maintenant
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSTAGRAM SECTION ===== -->
+<section class="instagram-section">
+  <div class="container">
+    <div class="instagram-header anim fade-up-sm">
+      <p class="section-label">@carre_sucre__57</p>
+      <h2 class="section-title">Suivez-nous sur <em>Instagram</em></h2>
+      <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener" class="btn-instagram-gradient">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Suivre sur Instagram
+      </a>
+    </div>
+    <div class="slideshow-container anim fade-up" style="transition-delay:0.3s">
+      <div class="slideshow" id="slideshow">
+        <video src="videos/insta-1.mp4" autoplay muted loop playsinline class="active"></video>
+        <video src="videos/insta-2.mp4" autoplay muted loop playsinline></video>
+        <video src="videos/insta-3.mp4" autoplay muted loop playsinline></video>
+        <video src="videos/insta-4.mp4" autoplay muted loop playsinline></video>
+        <button class="slide-arrow left" onclick="slideChange(-1)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="slide-arrow right" onclick="slideChange(1)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="slide-dots" id="slideDots">
+        <button class="slide-dot active" onclick="slideTo(0)"></button>
+        <button class="slide-dot" onclick="slideTo(1)"></button>
+        <button class="slide-dot" onclick="slideTo(2)"></button>
+        <button class="slide-dot" onclick="slideTo(3)"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-col">
+      <div class="footer-brand-name">
+        <img src="assets/logo/logo-blanc.png" alt="Logo Carré Sucré" loading="lazy">
+        <span>Carré Sucré</span>
+      </div>
+      <p class="brand-desc">Pâtisserie artisanale halal à Guénange. Des créations sur mesure pour tous vos événements : mariages, anniversaires, baptêmes et bien plus.</p>
+      <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener" class="footer-insta-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        @carre_sucre__57
+      </a>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="#hero">Accueil</a>
+      <a href="#histoire">Notre Histoire</a>
+      <a href="#creations">Créations</a>
+      <a href="#saveurs">Saveurs</a>
+      <a href="#avis">Avis Clients</a>
+      <a href="#commander">Commander</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="footer-contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Guénange, 57310, Moselle</span>
+      </div>
+      <div class="footer-contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <a href="https://www.instagram.com/carre_sucre__57/" target="_blank" rel="noopener">Nous contacter via Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Carré Sucré — Pâtisserie Artisanale Halal à Guénange. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script>
+// ===== MARQUEE BANNER =====
+(function() {
+  const items = ['Fait maison', 'Sur mesure', 'Événementiel', 'Guénange 57', 'Halal'];
+  const track = document.getElementById('marqueeTrack');
+  if (!track) return;
+  let html = '';
+  for (let r = 0; r < 8; r++) {
+    items.forEach(item => {
+      html += '<span class="marquee-item">' + item + '</span><span class="marquee-sep">✦</span>';
+    });
+  }
+  track.innerHTML = html;
+})();
+
+// ===== HEADER SCROLL =====
+const header = document.getElementById('header') || document.querySelector('.header');
+const navLinks = document.querySelectorAll('.nav-link');
+const sections = ['commander','avis','saveurs','creations','histoire','hero'];
+
+function onScroll() {
+  if (!header) return;
+  // Header state
+  if (window.scrollY > 50) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+
+  // Active nav link
+  for (const id of sections) {
+    const el = document.getElementById(id);
+    if (el && el.getBoundingClientRect().top <= 120) {
+      navLinks.forEach(l => l.classList.remove('active'));
+      const activeLink = document.querySelector('.nav-link[href="#' + id + '"]');
+      if (activeLink) activeLink.classList.add('active');
+      break;
+    }
+  }
+
+  // Hero parallax
+  const scrollY = window.scrollY;
+  const heroH = window.innerHeight || 1;
+  if (scrollY < heroH) {
+    const progress = scrollY / heroH;
+    const heroBg = document.getElementById('heroBg');
+    const heroContent = document.getElementById('heroContent');
+    if (heroBg) heroBg.style.transform = 'scale(' + (1 + progress * 0.15) + ')';
+    if (heroContent) {
+      heroContent.style.transform = 'translateY(' + (progress * 200) + 'px)';
+      heroContent.style.opacity = 1 - progress;
+    }
+  }
+
+  // About parallax
+  const aboutImages = document.getElementById('aboutImages');
+  const aboutText = document.getElementById('aboutText');
+  if (!aboutImages || !aboutText) return;
+  const h = window.innerHeight || 1;
+  if (aboutImages) {
+    const rect = aboutImages.getBoundingClientRect();
+    const center = rect.top + rect.height / 2;
+    const viewCenter = h / 2;
+    const offset = (center - viewCenter) / h;
+    aboutImages.style.transform = aboutImages.classList.contains('visible') ? 'translateY(' + (offset * 60) + 'px)' : '';
+  }
+  if (aboutText) {
+    const rect = aboutText.getBoundingClientRect();
+    const center = rect.top + rect.height / 2;
+    const viewCenter = h / 2;
+    const offset = (center - viewCenter) / h;
+    if (aboutText.classList.contains('visible')) {
+      aboutText.style.transform = 'translateY(' + (offset * 40) + 'px)';
+    }
+  }
+}
+
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// ===== MOBILE MENU =====
+let menuOpen = false;
+function toggleMenu() {
+  menuOpen = !menuOpen;
+  document.getElementById('mobileMenu').classList.toggle('open', menuOpen);
+  document.getElementById('menu-icon').style.display = menuOpen ? 'none' : 'block';
+  document.getElementById('close-icon').style.display = menuOpen ? 'block' : 'none';
+  // Stagger mobile links
+  const links = document.querySelectorAll('#mobileMenu a');
+  links.forEach((link, i) => {
+    link.style.transitionDelay = menuOpen ? (i * 0.05) + 's' : '0s';
+  });
+}
+function closeMenu() {
+  menuOpen = false;
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.getElementById('menu-icon').style.display = 'block';
+  document.getElementById('close-icon').style.display = 'none';
+}
+
+// ===== INTERSECTION OBSERVER ANIMATIONS =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      // Highlight marks
+      if (entry.target.classList.contains('about-text') || (entry.target.closest && entry.target.closest('.about-text'))) {
+        const marks = document.querySelectorAll('.highlight-mark');
+        marks.forEach(m => m.classList.add('is-visible'));
+      }
+    }
+  });
+}, { threshold: 0.1, rootMargin: '-50px' });
+
+document.querySelectorAll('.anim').forEach(el => observer.observe(el));
+
+// Also observe about-text for highlight marks
+const aboutTextEl = document.querySelector('.about-text');
+if (aboutTextEl) {
+  const markObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        document.querySelectorAll('.highlight-mark').forEach(m => m.classList.add('is-visible'));
+      }
+    });
+  }, { threshold: 0.3, rootMargin: '-80px' });
+  markObserver.observe(aboutTextEl);
+}
+
+// ===== SLIDESHOW =====
+let currentSlide = 0;
+const slideshow = document.getElementById('slideshow');
+const videos = slideshow ? slideshow.querySelectorAll('video') : [];
+const dots = document.querySelectorAll('.slide-dot');
+let slideInterval;
+
+function slideTo(index) {
+  if (videos.length === 0 || dots.length === 0) return;
+  videos[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+  currentSlide = (index + videos.length) % videos.length;
+  videos[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+  resetSlideTimer();
+}
+
+function slideChange(dir) {
+  slideTo(currentSlide + dir);
+}
+
+function resetSlideTimer() {
+  if (videos.length === 0 || dots.length === 0) return;
+  clearInterval(slideInterval);
+  slideInterval = setInterval(() => slideTo(currentSlide + 1), 8000);
+}
+if (videos.length > 0 && dots.length > 0) {
+  resetSlideTimer();
+}
+
+// Swipe support
+let touchStartX = 0;
+if (slideshow) {
+  slideshow.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+  slideshow.addEventListener('touchend', e => {
+    const diff = touchStartX - e.changedTouches[0].screenX;
+    if (Math.abs(diff) > 50) {
+      slideChange(diff > 0 ? 1 : -1);
+    }
+  }, { passive: true });
+  // Mouse wheel pour le slideshow
+  slideshow.addEventListener('wheel', e => {
+    e.preventDefault();
+    if (e.deltaY > 0) slideChange(1);
+    else slideChange(-1);
+  }, { passive: false });
+}
+
+// Avis scroll
+function scrollAvis(direction) {
+  const grid = document.getElementById('avisGrid');
+  const scrollAmount = 380;
+  grid.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+}
+
+// Auto-scroll horizontal
+let avisAutoScroll;
+let avisGridEl = document.getElementById('avisGrid');
+
+if (avisGridEl) {
+  // Mouse wheel pour les avis
+  avisGridEl.addEventListener('wheel', e => {
+    e.preventDefault();
+    avisGridEl.scrollLeft += e.deltaY;
+  }, { passive: false });
+}
+
+function startAvisAutoScroll() {
+  avisAutoScroll = setInterval(() => {
+    const grid = document.getElementById('avisGrid');
+    if (grid.scrollLeft + grid.clientWidth >= grid.scrollWidth) {
+      grid.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+      grid.scrollBy({ left: 380, behavior: 'smooth' });
+    }
+  }, 4000);
+}
+function stopAvisAutoScroll() {
+  clearInterval(avisAutoScroll);
+}
+
+// Auto-scroll events & avis swipe - only if avisGridEl exists
+if (avisGridEl) {
+  avisGridEl.addEventListener('mouseenter', stopAvisAutoScroll);
+  avisGridEl.addEventListener('mouseleave', startAvisAutoScroll);
+  startAvisAutoScroll();
+
+  // Avis swipe support
+  let avisTouchStartX = 0;
+  avisGridEl.addEventListener('touchstart', e => { avisTouchStartX = e.changedTouches[0].screenX; }, { passive: true });
+  avisGridEl.addEventListener('touchend', e => {
+    const diff = avisTouchStartX - e.changedTouches[0].screenX;
+    if (Math.abs(diff) > 50) {
+      scrollAvis(diff > 0 ? 1 : -1);
+    }
+}, { passive: true });
+}
+
+</script>
+</body>
+</html>
